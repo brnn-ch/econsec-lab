@@ -1,0 +1,6 @@
+pandas
+matplotlib
+pytest
+# gercek LLM calistirmak icin (istege bagli):
+# anthropic
+# openai

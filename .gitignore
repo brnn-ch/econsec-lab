@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+# kisisel yapilandirma ve ham LLM ciktilari (anahtar icermez ama ilk surumde yuklenmez)
+models.json
+results_llm/
+deneme/
+.env

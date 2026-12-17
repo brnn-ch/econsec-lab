@@ -1,0 +1,6 @@
+[
+  {"name": "claude-modeli", "provider": "anthropic", "model": "MODEL_KIMLIGI", "api_key_env": "ANTHROPIC_API_KEY"},
+  {"name": "gpt-modeli", "provider": "openai_compat", "model": "MODEL_KIMLIGI", "api_key_env": "OPENAI_API_KEY"},
+  {"name": "deepseek-modeli", "provider": "openai_compat", "model": "MODEL_KIMLIGI", "base_url": "https://api.deepseek.com", "api_key_env": "DEEPSEEK_API_KEY"},
+  {"name": "gemini-modeli", "provider": "openai_compat", "model": "MODEL_KIMLIGI", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/", "api_key_env": "GEMINI_API_KEY"}
+]
